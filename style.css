@@ -2,3 +2,9 @@ h1{
     color: red;
     font-weight: bolder;
 }
+.containner{
+    grid-column: auto;
+}
+.containner img{
+    width: 385px;
+}
